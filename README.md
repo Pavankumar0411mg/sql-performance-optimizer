@@ -86,4 +86,4 @@ The latest validation completed with 24 passing tests.
 
 ## Important limitations
 
-The current real benchmark dataset contains 72 records from 18 query templates on the development database. The resulting model is an initial research baseline, not a production-quality performance predictor. Recommendations are advisory, and the dashboard does not automatically create indexes or rewrite SQL.
+The current real benchmark dataset contains 72 records from 18 query templates on the development database. The resulting model is an initial research baseline, not a production-quality performance predictor. Recommendations are advisory, and the dashboard does not automatically create indexes or rewrite SQL.       
